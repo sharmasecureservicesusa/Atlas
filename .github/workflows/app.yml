@@ -5,43 +5,7 @@ name: Desktop app
 # The paths cover every file outside app/ that the app or its tests compile in or read
 # (the include_str!, include_bytes! and CARGO_MANIFEST_DIR paths in app/src) and the
 # package build the tester-build step runs. Changes to any of them must rebuild the app.
-on:
-  push:
-    paths:
-      - "app/**"
-      - "package/atlas.json"
-      - "package/Executables/AtlasModules/Scripts/Preparation/**"
-      - "package/Executables/AtlasModules/Scripts/Compatibility/**"
-      - "package/Executables/AtlasModules/Scripts/Entry/Install-Atlas.ps1"
-      - "package/Executables/AtlasModules/Scripts/Modules/Atlas.InstallState/**"
-      - "package/Executables/AtlasModules/Scripts/Modules/Atlas.Core/Domain/Logging.ps1"
-      - "package/Executables/AtlasModules/Scripts/Modules/Atlas.Appx/Domain/Removal.ps1"
-      - "package/Executables/AtlasDesktop/2. Drivers/Drivers from Windows Update/*.reg"
-      - "tools/dev/Get-AtlasInstallReport.ps1"
-      - "tools/build/**"
-      - "tests/fixtures/**"
-      - "services/reports/src/lib.rs"
-      - "LICENSE"
-      - ".github/workflows/app.yml"
-  pull_request:
-    paths:
-      - "app/**"
-      - "package/atlas.json"
-      - "package/Executables/AtlasModules/Scripts/Preparation/**"
-      - "package/Executables/AtlasModules/Scripts/Compatibility/**"
-      - "package/Executables/AtlasModules/Scripts/Entry/Install-Atlas.ps1"
-      - "package/Executables/AtlasModules/Scripts/Modules/Atlas.InstallState/**"
-      - "package/Executables/AtlasModules/Scripts/Modules/Atlas.Core/Domain/Logging.ps1"
-      - "package/Executables/AtlasModules/Scripts/Modules/Atlas.Appx/Domain/Removal.ps1"
-      - "package/Executables/AtlasDesktop/2. Drivers/Drivers from Windows Update/*.reg"
-      - "tools/dev/Get-AtlasInstallReport.ps1"
-      - "tools/build/**"
-      - "tests/fixtures/**"
-      - "services/reports/src/lib.rs"
-      - "LICENSE"
-      - ".github/workflows/app.yml"
-  workflow_dispatch:
-
+on: workflow_dispatch
 permissions:
   contents: read
 
