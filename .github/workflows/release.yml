@@ -2,13 +2,7 @@ name: Release
 
 # Actions are pinned by SHA; Dependabot updates the SHA and its version comment together.
 
-on:
-  push:
-    tags:
-      - "v*"
-
-# Jobs opt into only the permissions they require. In particular, the build job cannot
-# mutate repository/release state and the publishing job never checks out repository code.
+on: workflow_dispatch
 permissions: {}
 
 concurrency:
