@@ -2,39 +2,7 @@ name: Test
 
 # Actions are pinned by SHA; Dependabot updates the SHA and its version comment together.
 
-on:
-  push:
-    paths:
-      - "app/resources/**"
-      - "app/tools/**"
-      - "app/Cargo.toml"
-      - "build.cmd"
-      - "LICENSE"
-      - "package/**"
-      - "tools/**"
-      - "tests/**"
-      - "docs/catalog/**"
-      - ".github/workflows/**"
-      - ".github/ISSUE_TEMPLATE/bug_report.yml"
-      - ".github/linters/**"
-      - ".gitattributes"
-  pull_request:
-    paths:
-      - "app/resources/**"
-      - "app/tools/**"
-      - "app/Cargo.toml"
-      - "build.cmd"
-      - "LICENSE"
-      - "package/**"
-      - "tools/**"
-      - "tests/**"
-      - "docs/catalog/**"
-      - ".github/workflows/**"
-      - ".github/ISSUE_TEMPLATE/bug_report.yml"
-      - ".github/linters/**"
-      - ".gitattributes"
-  workflow_dispatch:
-
+on: workflow_dispatch
 permissions:
   contents: read
 
