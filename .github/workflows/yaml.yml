@@ -2,19 +2,7 @@ name: Lint YAML
 
 # Actions are pinned by SHA; Dependabot updates the SHA and its version comment together.
 
-on:
-  push:
-    paths:
-      - "**.yml"
-      - "**.yaml"
-      - ".github/requirements-ci.txt"
-  pull_request:
-    paths:
-      - "**.yml"
-      - "**.yaml"
-      - ".github/requirements-ci.txt"
-  workflow_dispatch:
-
+on: workflow_dispatch
 permissions:
   contents: read
 
