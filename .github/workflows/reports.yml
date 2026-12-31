@@ -2,13 +2,7 @@ name: Reports service
 
 # Actions are pinned by SHA; Dependabot updates the SHA and its version comment together.
 
-on:
-  push:
-    paths: ["services/reports/**", "services/reports-mcp/**", ".github/workflows/reports.yml"]
-  pull_request:
-    paths: ["services/reports/**", "services/reports-mcp/**", ".github/workflows/reports.yml"]
-  workflow_dispatch:
-
+on: workflow_dispatch
 permissions:
   contents: read
 
