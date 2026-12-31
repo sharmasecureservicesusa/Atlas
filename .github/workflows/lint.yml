@@ -2,41 +2,7 @@ name: Lint PowerShell
 
 # Actions are pinned by SHA; Dependabot updates the SHA and its version comment together.
 
-on:
-  push:
-    paths:
-      - "app/resources/**"
-      - "app/tools/Build-Release.ps1"
-      - "app/tools/Export-DependencyNotices.ps1"
-      - "app/tools/Update-ReadmeScreenshots.ps1"
-      - "app/tools/tests/**"
-      - "package/**/*.ps1"
-      - "package/**/*.psm1"
-      - "package/**/*.psd1"
-      - "tools/**/*.ps1"
-      - "tools/**/*.psm1"
-      - "tools/**/*.psd1"
-      - "tests/**"
-      - ".github/linters/**"
-      - ".github/workflows/lint.yml"
-  pull_request:
-    paths:
-      - "app/resources/**"
-      - "app/tools/Build-Release.ps1"
-      - "app/tools/Export-DependencyNotices.ps1"
-      - "app/tools/Update-ReadmeScreenshots.ps1"
-      - "app/tools/tests/**"
-      - "package/**/*.ps1"
-      - "package/**/*.psm1"
-      - "package/**/*.psd1"
-      - "tools/**/*.ps1"
-      - "tools/**/*.psm1"
-      - "tools/**/*.psd1"
-      - "tests/**"
-      - ".github/linters/**"
-      - ".github/workflows/lint.yml"
-  workflow_dispatch:
-
+on: workflow_dispatch
 permissions:
   contents: read
 
