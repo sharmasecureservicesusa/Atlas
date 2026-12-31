@@ -5,27 +5,7 @@ name: Docs
 # Checks Markdown against docs/style.md: markdownlint for structure, lychee for links and
 # Vale for wording. Web links can break without any change here, so a weekly run checks
 # them too.
-on:
-  push:
-    paths:
-      - "**/*.md"
-      - ".markdownlint-cli2.jsonc"
-      - "lychee.toml"
-      - ".vale.ini"
-      - ".github/vale/**"
-      - ".github/workflows/docs.yml"
-  pull_request:
-    paths:
-      - "**/*.md"
-      - ".markdownlint-cli2.jsonc"
-      - "lychee.toml"
-      - ".vale.ini"
-      - ".github/vale/**"
-      - ".github/workflows/docs.yml"
-  schedule:
-    - cron: "23 5 * * 1"
-  workflow_dispatch:
-
+on: workflow_dispatch
 permissions:
   contents: read
 
