@@ -19,15 +19,7 @@ name: Integration (lab VM)
 #   other than the built-in Administrator, which Atlas refuses)
 # Secrets: ATLAS_LAB_PASSWORD (that account's password)
 
-on:
-  workflow_dispatch:
-    inputs:
-      options:
-        description: "Comma-separated option ids from atlas.json for the install"
-        required: false
-        default: "defender-enable,mitigations-default,auto-updates-default,keyboard-shortcuts"
-        type: string
-
+on: workflow_dispatch
 permissions:
   contents: read
 
