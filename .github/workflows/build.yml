@@ -2,23 +2,7 @@ name: Build Atlas package
 
 # Actions are pinned by SHA; Dependabot updates the SHA and its version comment together.
 
-on:
-  push:
-    paths:
-      - "package/**"
-      - "tools/**"
-      - ".github/requirements-ci.txt"
-      - ".github/workflows/build.yml"
-  workflow_dispatch:
-    inputs:
-      branch:
-        description: "Branch or ref to build without publishing"
-        required: true
-        default: "main"
-        type: string
-
-# This workflow executes repository code and downloaded build dependencies. It may read the
-# checkout and upload review artifacts, but it must never receive a repository-write token.
+on: workflow_dispatch
 permissions:
   contents: read
 
